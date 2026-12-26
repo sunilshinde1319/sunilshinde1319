@@ -28,10 +28,10 @@
   </a>
 </div>
 
----
+<!-- --- -->
 
 <!-- ================= SPOTLIGHT PROJECT ================= -->
-## ✨ Spotlight: My Interactive Portfolio
+<!-- ## ✨ Spotlight: My Interactive Portfolio
 
 I designed and built my personal portfolio to be an interactive experience, not just a static page. It showcases my skills in frontend development and my attention to detail.
 
@@ -39,16 +39,16 @@ I designed and built my personal portfolio to be an interactive experience, not 
   <a href="https://s3portfolio.netlify.app/" target="_blank">
     <!-- This is a high-quality placeholder GIF. Replace it with a recording of your own portfolio for the best result! -->
     <img src="portfolio-demo.gif" alt="Portfolio Live Demo GIF" width="800"/>
-  </a>
+  <!-- </a>
 </div>
 
 **Key Features:**
 - **🎨 Dual-Theme System:** A sleek theme switcher for both light and dark modes.
 - **🖱️ Custom Interactive Cursor:** A fun, custom cursor that provides visual feedback.
 - **✨ 3D Tilt Effect:** Interactive 3D tilt effect on the skill cards.
-- **🚀 Scroll Animations:** Smooth, animated sections that appear on scroll.
+- **🚀 Scroll Animations:** Smooth, animated sections that appear on scroll. -->
 
----
+<!-- --- --> -->
 
 <!-- ================= TECH STACK ================= -->
 ## 🛠️ My Tech Stack
